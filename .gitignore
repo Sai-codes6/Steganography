@@ -1,0 +1,10 @@
+# Build artefacts
+*.o
+*.out
+stego
+stego_asan
+
+# Generated stego / decode output
+stego.bmp
+decode.txt
+out.txt
